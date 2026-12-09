@@ -42,4 +42,15 @@ Project Type: Undergraduate Academic Assignment
 
 ![Revenue vs Ticket Price](ticket%20price%20and%20revenue.png)
 
+## Model Evaluation Results
+
+| Metric | Value |
+|---|---:|
+| MSE | 5708632809 |
+| RMSE | 75555.49 |
+| MAE | 52791.69 |
+| MAPE | 67.39881% |
+
+Detailed results are available in `model_evaluation.csv`.
+
 Software: R / RStudio
