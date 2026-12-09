@@ -1,2 +1,41 @@
 # PIA-Revenue-Prediction-Using-R
-Regression analysis of PIA ticket prices and revenue using R, including data visualization, model fitting, and performance evaluation.
+
+## Project Overview
+This academic project applies Simple Linear Regression
+to study the relationship between ticket prices and
+revenue using an airline operations dataset.
+
+## Objectives
+- Explore the relationship between ticket price and revenue.
+- Apply Simple Linear Regression.
+- Visualize data using ggplot2.
+- Evaluate model performance using error metrics.
+
+## Tools & Technologies
+- R Programming
+- RStudio
+- readxl
+- ggplot2
+
+## Statistical Methods
+- Exploratory Data Analysis
+- Simple Linear Regression
+- Mean Squared Error (MSE)
+- Root Mean Squared Error (RMSE)
+- Mean Absolute Error (MAE)
+- Mean Absolute Percentage Error (MAPE)
+
+## Project Structure
+- R/regression_analysis.R
+
+## Dataset
+The dataset was provided by the course instructor
+for academic purposes. It is not included in this
+repository.
+
+## Academic Context
+Course: Introduction to Regression Analysis
+
+Project Type: Undergraduate Academic Assignment
+
+Software: R / RStudio
