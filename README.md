@@ -38,4 +38,8 @@ Course: Introduction to Regression Analysis
 
 Project Type: Undergraduate Academic Assignment
 
+### Revenue vs Ticket Price PNG
+
+![Revenue vs Ticket Price](ticket%20price%20and%20revenue.png)
+
 Software: R / RStudio
